@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniyal</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #0a0a0a;
+            font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+            overflow: hidden;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        .name {
+            font-size: clamp(6rem, 20vw, 18rem);
+            font-weight: 900;
+            letter-spacing: 0.05em;
+            color: #ffffff;
+            text-transform: capitalize;
+            text-shadow:
+                0 0 20px rgba(255, 255, 255, 0.3),
+                0 0 60px rgba(100, 180, 255, 0.4),
+                0 0 100px rgba(100, 150, 255, 0.2),
+                0 0 200px rgba(80, 120, 255, 0.15);
+            animation: gentleGlow 3s ease-in-out infinite alternate;
+        }
+
+        .subtitle {
+            font-size: clamp(1rem, 3vw, 2.5rem);
+            font-weight: 300;
+            color: rgba(255, 255, 255, 0.5);
+            letter-spacing: 0.3em;
+            margin-top: 0.5rem;
+            text-transform: uppercase;
+        }
+
+        @keyframes gentleGlow {
+            0% {
+                text-shadow:
+                    0 0 20px rgba(255, 255, 255, 0.3),
+                    0 0 60px rgba(100, 180, 255, 0.4),
+                    0 0 100px rgba(100, 150, 255, 0.2);
+            }
+            100% {
+                text-shadow:
+                    0 0 30px rgba(255, 255, 255, 0.5),
+                    0 0 80px rgba(120, 200, 255, 0.6),
+                    0 0 140px rgba(100, 160, 255, 0.35),
+                    0 0 240px rgba(80, 130, 255, 0.2);
+            }
+        }
+
+        /* Optional: subtle background particles effect using radial gradient */
+        body::before {
+            content: '';
+            position: fixed;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(ellipse at center, rgba(30, 60, 120, 0.08) 0%, transparent 70%);
+            pointer-events: none;
+            animation: bgPulse 8s ease-in-out infinite;
+        }
+
+        @keyframes bgPulse {
+            0%,
+            100% {
+                opacity: 0.6;
+            }
+            50% {
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="name">Daniyal</h1>
+        <p class="subtitle">✨ Welcome ✨</p>
+    </div>
+</body>
+</html>
